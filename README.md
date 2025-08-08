@@ -6,7 +6,7 @@ Este es una landing page donde se pueden observar productos y estadísticas reco
 
 ```bash
 # Clona el repositorio
-git clone https://github.com/tu-usuario/tablero_vue.git
+https://github.com/Fmadriz19/tablero_vue.git
 
 # Entra a la carpeta del proyecto
 cd tablero_vue
